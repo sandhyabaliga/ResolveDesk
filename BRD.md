@@ -6,7 +6,7 @@
 - Application: ResolveDesk
 - Project type: Full-stack Issue Tracker System
 - Purpose: Full Stack Developer Internship Technical Assessment
-- Prepared by: Sandhya Lakshmi Baliga
+- Prepared by: Sandhyalaxmi Baliga
 
 ## 2. Business Need
 
@@ -159,7 +159,7 @@ Vercel delivers the browser application. Render processes API requests and commu
 3. Set frontend as the root directory.
 4. Set npm run build as the build command.
 5. Set dist as the output directory.
-6. Configure VITE_API_URL with the hosted API URL.
+6. Configure the production API URL in frontend/src/services/api.js.
 7. Deploy the application.
 8. Configure the backend CLIENT_ORIGIN using the final frontend URL.
 
@@ -173,11 +173,13 @@ After an update, verify build logs, API availability, authentication, database o
 
 If a release fails, restore the previous working deployment or revert the problematic Git commit.
 
+
 ### 9.7 Hosted Application Addresses
 
-- Frontend URL: Pending deployment
-- API URL: Pending deployment
-- Repository URL: Pending upload
+- Frontend URL: https://resolve-desk-seven.vercel.app
+- API URL: https://resolvedesk-api-acuz.onrender.com
+- Repository URL: https://github.com/sandhyabaliga/ResolveDesk
+- Health Check: https://resolvedesk-api-acuz.onrender.com/api/health
 
 ## 10. Verification Plan
 

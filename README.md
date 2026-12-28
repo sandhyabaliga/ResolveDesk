@@ -9,9 +9,15 @@ Rather than relying on scattered messages or manual records, team members can se
 
 ## Live Application
 
-- Frontend: Pending deployment
-- Backend: Pending deployment
-- Source code: Pending GitHub upload
+## Live Application
+
+- [Live Website](https://resolve-desk-seven.vercel.app)
+- [Backend API](https://resolvedesk-api-acuz.onrender.com)
+- [API Health Check](https://resolvedesk-api-acuz.onrender.com/api/health)
+- [GitHub Repository](https://github.com/sandhyabaliga/ResolveDesk)
+
+The backend is hosted on Render's free tier.
+The first request after inactivity may take a minute.
 
 ## Application Capabilities
 
@@ -136,6 +142,10 @@ npm run dev
 Open the URL displayed by Vite.
 
 ## Application Configuration
+
+The production API URL is configured in
+`frontend/src/services/api.js`.
+The VITE_API_URL variable is used for local development.
 
 ### Backend environment variables
 
