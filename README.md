@@ -9,8 +9,6 @@ Rather than relying on scattered messages or manual records, team members can se
 
 ## Live Application
 
-## Live Application
-
 - [Live Website](https://resolve-desk-seven.vercel.app)
 - [Backend API](https://resolvedesk-api-acuz.onrender.com)
 - [API Health Check](https://resolvedesk-api-acuz.onrender.com/api/health)
